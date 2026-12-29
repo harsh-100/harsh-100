@@ -24,50 +24,15 @@ I'm a Master's student in Digital Transformation at FH Dortmund, with a B.Tech i
 
 ## <samp>02 /</samp> Selected work
 
-<a href="https://github.com/harsh-100/github-repo-doctor">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-github-repo-doctor-light-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/project-github-repo-doctor-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-github-repo-doctor-light.svg">
-  <img src="assets/project-github-repo-doctor-dark.svg" width="100%" alt="github-repo-doctor: a Python CLI for AI-assisted codebase health analysis. Static tools, then code, security and testing agents, then a reviewer.">
-</picture>
-</a>
+<a href="https://github.com/harsh-100/github-repo-doctor"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-github-repo-doctor-light-mobile.svg"><source media="(max-width: 600px)" srcset="assets/project-github-repo-doctor-dark-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-github-repo-doctor-light.svg"><img src="assets/project-github-repo-doctor-dark.svg" width="100%" alt="github-repo-doctor: a Python CLI for AI-assisted codebase health analysis. Static tools, then code, security and testing agents, then a reviewer."></picture></a>
 
-<a href="https://github.com/harsh-100/zero_to_scalable">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-zero_to_scalable-light-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/project-zero_to_scalable-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-zero_to_scalable-light.svg">
-  <img src="assets/project-zero_to_scalable-dark.svg" width="100%" alt="zero_to_scalable: high-concurrency coupon claiming with Redis, PM2, worker threads and PostgreSQL SKIP LOCKED.">
-</picture>
-</a>
+<a href="https://github.com/harsh-100/zero_to_scalable"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-zero_to_scalable-light-mobile.svg"><source media="(max-width: 600px)" srcset="assets/project-zero_to_scalable-dark-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-zero_to_scalable-light.svg"><img src="assets/project-zero_to_scalable-dark.svg" width="100%" alt="zero_to_scalable: high-concurrency coupon claiming with Redis, PM2, worker threads and PostgreSQL SKIP LOCKED."></picture></a>
 
-<a href="https://github.com/harsh-100/rootCareAi">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-rootCareAi-light-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/project-rootCareAi-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-rootCareAi-light.svg">
-  <img src="assets/project-rootCareAi-dark.svg" width="100%" alt="rootCareAi: an AI symptom-understanding web app built with Next.js, TypeScript, Gemini and MongoDB. Not a diagnostic tool.">
-</picture>
-</a>
+<a href="https://github.com/harsh-100/rootCareAi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-rootCareAi-light-mobile.svg"><source media="(max-width: 600px)" srcset="assets/project-rootCareAi-dark-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-rootCareAi-light.svg"><img src="assets/project-rootCareAi-dark.svg" width="100%" alt="rootCareAi: an AI symptom-understanding web app built with Next.js, TypeScript, Gemini and MongoDB. Not a diagnostic tool."></picture></a>
 
-<a href="https://github.com/harsh-100/ai-research-agent">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-ai-research-agent-light-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/project-ai-research-agent-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-ai-research-agent-light.svg">
-  <img src="assets/project-ai-research-agent-dark.svg" width="100%" alt="ai-research-agent: a scheduled Python job where Gemini researches new AI tools and files the report into Notion.">
-</picture>
-</a>
+<a href="https://github.com/harsh-100/ai-research-agent"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-ai-research-agent-light-mobile.svg"><source media="(max-width: 600px)" srcset="assets/project-ai-research-agent-dark-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-ai-research-agent-light.svg"><img src="assets/project-ai-research-agent-dark.svg" width="100%" alt="ai-research-agent: a scheduled Python job where Gemini researches new AI tools and files the report into Notion."></picture></a>
 
-<a href="https://github.com/harsh-100/gamify-resume">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-gamify-resume-light-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/project-gamify-resume-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-gamify-resume-light.svg">
-  <img src="assets/project-gamify-resume-dark.svg" width="100%" alt="gamify-resume: a playable pixel-art platformer of my career, built with Next.js and Phaser 3.">
-</picture>
-</a>
+<a href="https://github.com/harsh-100/gamify-resume"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-gamify-resume-light-mobile.svg"><source media="(max-width: 600px)" srcset="assets/project-gamify-resume-dark-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-gamify-resume-light.svg"><img src="assets/project-gamify-resume-dark.svg" width="100%" alt="gamify-resume: a playable pixel-art platformer of my career, built with Next.js and Phaser 3."></picture></a>
 
 [github-repo-doctor](https://github.com/harsh-100/github-repo-doctor) · [zero_to_scalable](https://github.com/harsh-100/zero_to_scalable) · [rootCareAi](https://github.com/harsh-100/rootCareAi) · [ai-research-agent](https://github.com/harsh-100/ai-research-agent) · [gamify-resume](https://github.com/harsh-100/gamify-resume) · [play the game ↗](https://game.harshagarwal.dev/)
 
