@@ -1,0 +1,21 @@
+name: Render profile stats
+
+# Renders the stats cards only. It does not save them back to the repository yet:
+# that step is pending the owner's approval.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render stats cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stats.py
